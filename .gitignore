@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3*
+*.db
+.env
+node_modules/
+.ruff_cache/
+.DS_Store
+*.sqlite3-*
+.env.*
